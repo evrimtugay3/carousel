@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101113">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Masaüstü rol yapma oyunları için canlı savaş ve tur takibi.">
+  <title>carousel — Savaş masası</title>
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="site-bar">
+    <div class="site-bar-inner">
+      <span class="wordmark"><span class="mark" aria-hidden="true"></span>carousel</span>
+      <div class="header-actions" id="header-actions"></div>
+    </div>
+  </header>
+  <main id="content" class="content" aria-busy="true">
+    <p class="message">Carousel yükleniyor…</p>
+  </main>
+  <div id="announcement" class="visually-hidden" role="status" aria-live="polite"></div>
+  <div id="feedback" class="feedback" role="status" aria-live="polite"></div>
+  <dialog id="dialog"></dialog>
+  <noscript><p class="message">Carousel’i kullanmak için JavaScript’i etkinleştir.</p></noscript>
+</body>
+</html>

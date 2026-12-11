@@ -1,0 +1,11 @@
+{
+  "name": "carousel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node --check server.mjs && node --check lib/combat.mjs"
+  }
+}
